@@ -24,7 +24,7 @@
     "url": "git+https://github.com/ji-renamer/ji-renamer.git"
   },
   "dependencies": {
-    "axios": "^1.13.5",
+    "axios": "^1.16.0",
     "change-case": "^5.4.4",
     "pdf-parse": "^1.1.1",
     "uuid": "^10.0.0",
